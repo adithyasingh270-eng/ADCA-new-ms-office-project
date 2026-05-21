@@ -1,0 +1,11 @@
+
+Private Sub CommandButton1_Click()
+If TextBox1.Text = "admin" And TextBox2.Text = "12345" Then
+    Application.Visible = True
+    Unload Me
+Else
+    TextBox1.Text = ""
+    TextBox2.Text = ""
+    MsgBox "Please Type Correct Login Username and Password...", vbCritical
+End If
+End Sub
